@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- namespace: 연결할 Mapper 인터페이스의 전체 경로 -->
+<mapper namespace="com.ex.board.mapper.BoardMapper">
+    <!-- id: 매퍼 인터페이스 메서드명 / resultType: 결과 담을 그릇 -->
+    <select id="selectBoardList" resultType="com.ex.board.vo.BoardVO">
+        SELECT BOARD_ID, TITLE, WRITER, VIEW_CNT, REG_DT
+        FROM TB_BOARD
+        ORDER BY BOARD_ID DESC
+    </select>
+
+</mapper>
