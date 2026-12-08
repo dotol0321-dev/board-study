@@ -10,7 +10,7 @@
 |---|---|
 | IDE | IntelliJ (프로젝트 경로: `C:\bokyeong\study\board`) |
 | Backend | Spring Boot 4.0.x, Java 17, MyBatis 4.0.1, Lombok |
-| DB | **MariaDB** (포트 `3307`, DB `board`, 계정 `study/study`) |
+| DB | **MariaDB** (포트 `3307`, DB `board`, 계정 `study`) |
 | DB 툴 | DBeaver |
 | Frontend | HTML + JavaScript(fetch) |
 | 패키지 | `com.ex.board` |
