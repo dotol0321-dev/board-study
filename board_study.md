@@ -15,7 +15,7 @@
 | Frontend | HTML + JavaScript(fetch) |
 | 패키지 | `com.ex.board` |
 
-> 회사 Oracle(ORCL)과 분리하기 위해 MariaDB를 따로 설치해서 사용함. 3306 포트는 기존 DB가 사용 중이라 **3307**로 설치함.
+> 3306 포트는 기존 DB가 사용 중이라 **3307**로 설치함.
 
 ---
 
@@ -81,7 +81,7 @@ CREATE TABLE TB_BOARD (
 );
 ```
 
-### Oracle과 다른 점 (나중에 Oracle로 옮길 때 참고)
+### Oracle과 다른 점
 
 | Oracle | MariaDB |
 |---|---|
@@ -122,7 +122,7 @@ src/main
 1. **Controller → Service → Mapper → DB** 흐름
 2. **XML `namespace`와 `id`** = Mapper 인터페이스의 경로와 메서드 이름
 3. **`map-underscore-to-camel-case`**: `BOARD_ID`가 `boardId`로 자동 연결됨
-4. **COMMIT**: DBeaver에서 INSERT한 뒤 커밋해야 Java에서 데이터가 보임
+4. **COMMIT**: DBeaver에서 INSERT한 뒤 커밋해야 Java에서 데이터가 보임(auto commit 꺼놓은 상태임)
 5. **`textContent` 사용**: 사용자 입력값을 화면에 넣을 때 XSS를 방지함
 6. **`<th>`와 `<td>`의 개수·순서를 일치**시켜야 표가 맞음
 7. **디버깅 순서**: F12 → Console(JS 오류) → Network(서버 응답)
@@ -176,7 +176,6 @@ git add .
 git commit -m "7단계: 상세 보기 구현"
 git push
 ```
-IntelliJ에서는 `Ctrl + K` → 메시지 입력 → **Commit and Push**로 할 수 있습니다.
 
 ### 자주 쓰는 확인 명령
 

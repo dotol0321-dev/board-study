@@ -4,6 +4,7 @@ import com.ex.board.mapper.BoardMapper;
 import com.ex.board.vo.BoardVO;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
@@ -16,5 +17,12 @@ public class BoardService {
     public List<BoardVO> getBoardList() {
         return boardMapper.selectBoardList();
     }
+
+    @Transactional
+    public BoardVO getBoard(Long boardId) {
+        boardMapper.updateViewCount(boardId);
+        return boardMapper.selectBoard(boardId);
+    }
+
 
 }

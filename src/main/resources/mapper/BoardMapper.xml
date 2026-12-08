@@ -11,4 +11,15 @@
         ORDER BY BOARD_ID DESC
     </select>
 
+    <select id="selectBoard" resultType="com.ex.board.vo.BoardVO">
+        SELECT BOARD_ID, TITLE, CONTENT, WRITER, VIEW_CNT, REG_DT, UPD_DT
+        FROM TB_BOARD
+        WHERE BOARD_ID = #{boardId}
+    </select>
+
+    <update id="updateViewCount">
+        UPDATE TB_BOARD
+        SET VIEW_CNT = VIEW_CNT + 1
+        WHERE BOARD_ID = #{boardId}
+    </update>
 </mapper>
