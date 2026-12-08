@@ -24,7 +24,7 @@ public class BoardController {
         return boardService.getBoard(id);
     }
 
-    @PostMapping()
+    @PostMapping
     public Long insertBoard(@RequestBody BoardVO boardVO) {
         return boardService.insertBoard(boardVO);
     }
