@@ -216,7 +216,7 @@ INDISYSTEM@INDI-SYSTEM MINGW64 /c/bokyeong/study/board (main)
 | 저장소가 있는데도 `not found` | PC에 다른 계정 로그인 정보가 저장되어 있음 (Private 저장소는 권한이 없으면 not found로 표시) | 자격 증명 관리자에서 `git:https://github.com` 삭제, 주소에 `dotol0321-dev@` 추가 후 다시 push |
 
 ### 보안 주의
-- `application.properties`의 DB 비밀번호(`study`)는 연습용이라 괜찮습니다.
+- `application.properties`의 DB 비밀번호 올리지 말 것
 - **회사 DB 주소나 실제 비밀번호는 절대 GitHub에 올리지 말 것.**
 - `.gitignore` 덕분에 `target/`, `.idea/` 등은 자동으로 제외됩니다.
 
