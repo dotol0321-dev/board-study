@@ -49,7 +49,7 @@
 spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
 spring.datasource.url=jdbc:mariadb://localhost:3307/board
 spring.datasource.username=study
-spring.datasource.password=study
+spring.datasource.password=
 
 mybatis.mapper-locations=classpath:mapper/*.xml
 mybatis.configuration.map-underscore-to-camel-case=true
