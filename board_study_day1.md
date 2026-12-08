@@ -81,7 +81,7 @@ CREATE TABLE TB_BOARD (
 );
 ```
 
-### Oracle과 다른 점 (나중에 Oracle로 옮길 때 참고)
+### Oracle과 다른 점
 
 | Oracle | MariaDB |
 |---|---|
