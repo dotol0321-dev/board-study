@@ -17,4 +17,6 @@ public interface BoardMapper {
     // 조회수 증가
     int updateViewCount(Long boardId);
 
+    // 등록
+    int insertBoard(BoardVO boardVO);
 }

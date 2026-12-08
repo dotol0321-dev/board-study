@@ -22,4 +22,9 @@
         SET VIEW_CNT = VIEW_CNT + 1
         WHERE BOARD_ID = #{boardId}
     </update>
+
+    <insert id="insertBoard" useGeneratedKeys="true" keyProperty="boardId">
+        INSERT INTO tb_board (title, content, writer)
+        VALUES (#{title}, #{content}, #{writer});
+    </insert>
 </mapper>
