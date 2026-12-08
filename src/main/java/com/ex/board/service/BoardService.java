@@ -24,5 +24,10 @@ public class BoardService {
         return boardMapper.selectBoard(boardId);
     }
 
+    public Long insertBoard(BoardVO boardVO) {
+        boardMapper.insertBoard(boardVO);
+        return boardVO.getBoardId();
+    }
+
 
 }

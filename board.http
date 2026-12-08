@@ -1,0 +1,15 @@
+### 글 등록
+POST http://localhost:8080/api/boards
+Content-Type: application/json
+
+{
+  "title": "HTTP 테스트",
+  "content": "콘솔에서 보낸 글입니다.",
+  "writer": "홍길동"
+}
+
+### 목록 조회
+GET http://localhost:8080/api/boards
+
+### 상세 조회
+GET http://localhost:8080/api/boards/1
