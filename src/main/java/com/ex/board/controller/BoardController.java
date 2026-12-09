@@ -20,9 +20,8 @@ public class BoardController {
         return boardService.getBoardList();
     }
 
-    // 상세 조회
-    // /api/boards/3            >> 조회수 증가
-    // /api/boards/3?edit=true  >> 조회수 증가 없음 (수정 화면용)
+    // 상세 조회      /api/boards/3            >> 조회수 증가
+    //              /api/boards/3?edit=true  >> 조회수 증가 없음 (수정 화면용)
     @GetMapping("/{id}")
     public BoardVO getBoard(@PathVariable Long id,
                             @RequestParam(defaultValue = "false") boolean edit) {
