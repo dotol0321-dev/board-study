@@ -25,8 +25,11 @@ form.addEventListener('submit', async (e) => {
         document.querySelector('#content').focus();
         return;
     }
+    const I = '/api/boards';
+    const U = '/api/boards?id=';
 
     try {
+
         // 3. 서버로 전송(POST /api/boards)
         const res = await fetch('/api/boards', {
             method: 'POST',

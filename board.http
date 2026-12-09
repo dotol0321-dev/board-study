@@ -13,3 +13,15 @@ GET http://localhost:8080/api/boards
 
 ### 상세 조회
 GET http://localhost:8080/api/boards/1
+
+### 글 수정
+PUT http://localhost:8080/api/boards/1
+Content-Type: application/json
+
+{
+  "title": "HTTP 수정한 제목",
+  "content": "HTTP 수정한 내용"
+}
+
+### 수정 화면용 조회 (조회수 그대로)
+GET http://localhost:8080/api/boards/1?edit=true
