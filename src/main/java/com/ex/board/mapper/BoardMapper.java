@@ -19,4 +19,7 @@ public interface BoardMapper {
 
     // 등록
     int insertBoard(BoardVO boardVO);
+
+    // 수정
+    int updateBoard(BoardVO boardVO);
 }
