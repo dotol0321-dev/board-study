@@ -44,4 +44,9 @@ public class BoardController {
         boardVO.setBoardId(id); // 주소의 번호를 VO에 넣어 줌
         return boardService.updateBoard(boardVO);
     }
+
+    @DeleteMapping("/{id}")
+    public int deleteBoard(@PathVariable Long id){
+        return boardService.deleteBoard(id);
+    }
 }

@@ -43,4 +43,10 @@ public class BoardService {
         return boardMapper.selectBoard(boardId);
     }
 
+    // 삭제
+    @Transactional
+    public int deleteBoard(Long boardId) {
+        return boardMapper.deleteBoard(boardId);
+    }
+
 }

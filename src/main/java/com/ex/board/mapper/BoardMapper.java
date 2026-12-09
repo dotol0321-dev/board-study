@@ -22,4 +22,7 @@ public interface BoardMapper {
 
     // 수정
     int updateBoard(BoardVO boardVO);
+
+    // 삭제
+    int deleteBoard(Long boardId);
 }
